@@ -1,0 +1,12 @@
+Patient ID: P001
+
+Blood Sugar Test
+
+Result:
+Fasting Blood Sugar: 180 mg/dL
+
+Reference Range:
+70-110 mg/dL
+
+Interpretation:
+High blood sugar level detected.

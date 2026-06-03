@@ -1,0 +1,19 @@
+Patient ID: P001
+Name: John Smith
+Age: 45
+Gender: Male
+
+Diagnosis:
+Type 2 Diabetes
+
+Medications:
+Metformin 500mg twice daily
+
+Doctor:
+Dr. Robert Wilson
+
+Last Visit:
+2025-12-10
+
+Notes:
+Patient advised to maintain low sugar diet and regular exercise.

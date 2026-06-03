@@ -1,0 +1,19 @@
+Patient ID: P002
+Name: Sarah Johnson
+Age: 38
+Gender: Female
+
+Diagnosis:
+Hypertension
+
+Medications:
+Amlodipine 5mg daily
+
+Doctor:
+Dr. Emily Davis
+
+Last Visit:
+2025-12-15
+
+Notes:
+Monitor blood pressure weekly.

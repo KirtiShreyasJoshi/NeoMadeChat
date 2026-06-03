@@ -1,0 +1,9 @@
+Hospital Policy
+
+Emergency cases receive priority treatment.
+
+Insurance claims must be processed within 48 hours.
+
+Patients must carry valid identification during admission.
+
+Medical records are accessible only to authorized personnel.

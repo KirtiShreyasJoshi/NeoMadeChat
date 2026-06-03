@@ -1,0 +1,12 @@
+Patient ID: P001
+
+Prescription
+
+Medicine:
+Metformin 500mg
+
+Dosage:
+Twice daily after meals
+
+Duration:
+90 days
